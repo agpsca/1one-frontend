@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: { default: "1one", template: "%s — 1one" },
-  description: "Gestão de produtos e custos em um só lugar",
+  title: { default: "Frontend Demo", template: "%s — Frontend Demo" },
+  description: "Portfolio demonstration of a responsive business application shell.",
   other: {
     "darkreader-lock": "true",
   },
@@ -40,9 +40,9 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="min-h-full flex flex-col bg-transparent">
         <div aria-hidden className="pointer-events-none fixed inset-0 -z-10">
           <GhostFibers
-            glowColor="#00664E"
-            secondaryColor="#05DC7F"
-            lineColor="#152E2B"
+            glowColor="#64748B"
+            secondaryColor="#CBD5E1"
+            lineColor="#1E293B"
             vignette={0.5}
             brightness={0.9}
           />
