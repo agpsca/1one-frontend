@@ -3,7 +3,6 @@
 import { CodeXmlIcon } from "lucide-react";
 import Link from "next/link";
 
-import { CorporateLogo } from "@/components/corporate-logo";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { Button } from "@/components/ui/button";
 import {
@@ -30,9 +29,9 @@ function BrandMark() {
   return (
     <span
       aria-hidden
-      className="flex size-8 shrink-0 items-center justify-center rounded-md border border-sidebar-border font-heading text-base font-medium text-sidebar-primary"
+      className="flex size-8 shrink-0 items-center justify-center rounded-md border border-sidebar-border text-sidebar-primary"
     >
-      1
+      <CodeXmlIcon className="size-4" />
     </span>
   );
 }
@@ -84,7 +83,7 @@ export function AppSidebar({ account }: { account: Account | null }) {
           <BrandMark />
           {!isCollapsed && (
             <span className="font-heading font-medium text-foreground">
-              1one
+              Demo Workspace
             </span>
           )}
         </Link>
@@ -116,27 +115,12 @@ export function AppSidebar({ account }: { account: Account | null }) {
           </>
         )}
         <UserProfile account={account} />
-
         <SidebarSeparator className="my-1" />
-        <div
-          className={cn(
-            "flex items-center gap-1.5 font-heading text-[10px] font-medium uppercase tracking-wider text-muted-foreground opacity-60 transition-opacity hover:opacity-100",
-            isCollapsed ? "justify-center" : "justify-center px-1 py-0.5",
-          )}
-        >
-          {!isCollapsed && <span>Licensed to</span>}
-          <CorporateLogo className="h-3.5 w-auto" />
-          <span className="sr-only">Empresa licenciada</span>
-          {!isCollapsed && (
-            <>
-              <span
-                aria-hidden
-                className="h-3 border-sidebar-border border-l"
-              />
-              <span>Developed with ♥️ by 360multi</span>
-            </>
-          )}
-        </div>
+        {!isCollapsed && (
+          <p className="px-1 py-1 text-center text-[10px] text-muted-foreground">
+            Portfolio demonstration
+          </p>
+        )}
       </SidebarFooter>
     </Sidebar>
   );
