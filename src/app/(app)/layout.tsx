@@ -27,7 +27,7 @@ export default async function AppLayout({
           <header className="relative flex h-14 shrink-0 items-center border-b border-border px-4 md:hidden">
             <SidebarTrigger aria-label="Abrir navegação" />
             <span className="absolute left-1/2 -translate-x-1/2 font-heading font-medium">
-              1one
+              Demo Workspace
             </span>
           </header>
 
